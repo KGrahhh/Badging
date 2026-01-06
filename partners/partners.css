@@ -1,0 +1,14 @@
+.dark {
+  background: linear-gradient(0,0,0,.6), rgba(0,0,0,.6), url('/badging/mountain.jpg') center/cover;
+}
+
+table{
+  width: 80%;
+  margin: 40px auto;
+  border-collapse: collapse;
+}
+
+td, th{
+  border: 1px solid #ccc;
+  padding: 15px;
+}

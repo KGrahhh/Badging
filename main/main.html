@@ -1,0 +1,16 @@
+<div class="hero">
+  <h1>{{ title }}</h1>
+  <p>{{ subtitle }}</p>
+  <button>Early-Bird Registration</button>
+</div>
+
+<h2 class="center">Join our Research Conferences around the Globe!</h2>
+
+<div class="cards">
+  @for (city of ['France', 'Seoul', 'San Francisco', 'Boston']; track city) {
+    <div class="card">
+      <h3>{{ city }}</h3>
+      <p>International conferences and events.</p>
+    </div>
+  }
+</div>

@@ -1,0 +1,18 @@
+<div class="hero dark">
+  <h1>Our Partners</h1>
+  <button>Become a Sponsor</button>
+</div>
+
+<table>
+  <tr>
+    <th>Company</th>
+    <th>Sponsorship</th>
+  </tr>
+
+  @for (partner of partners; track partner.name) {
+    <tr>
+      <td>{{ partner.name }}</td>
+      <td>{{ partner.level }}</td>
+    </tr>
+  }
+</table>

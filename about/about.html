@@ -1,0 +1,17 @@
+<div class="hero">
+  <h1>About the Organization</h1>
+  <button type="button" (click)="showGift()">Learn More</button>
+</div>
+
+<div class="content">
+  <p>
+    We believe in transparency, cooperation globally, and free exchange of ideas.
+  </p>
+
+  @if (showMore) {
+    <p>
+      Our organization works to promote openness, collaboration, and shared
+      knowledge across borders.
+    </p>
+  }
+</div>
